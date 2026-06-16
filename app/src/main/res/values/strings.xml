@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BudgetBuddy</string>
+    <string name="spell_checker_service">Nama Layanan Pemeriksa Ejaan Anda</string>
+    <string name="delete_button">Delete Button</string>
+</resources>

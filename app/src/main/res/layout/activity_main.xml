@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/Logo"
+        android:layout_width="match_parent"
+        android:layout_height="340dp"
+        android:src="@drawable/logobudget"
+        android:paddingTop="115dp"/>
+
+    <TextView
+        android:id="@+id/textViewDesk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Ini Waktunya Mengelola Keuangan Anda dengan Lebih Baik"
+        android:textColor="#3498DB"
+        android:textSize="17dp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginVertical="55dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginEnd="100dp"/>
+
+    <Button
+        android:id="@+id/btnMulai"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:backgroundTint="#3498DB"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Mulai"
+        android:textSize="20dp"
+        android:textStyle="bold" />
+
+</LinearLayout>
